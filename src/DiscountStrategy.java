@@ -1,3 +1,3 @@
-public interface DiscountStrategy {
+public interface DiscountStrategy {  //abstraction
     double applyDiscount(double price);
 }

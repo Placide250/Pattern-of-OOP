@@ -2,12 +2,12 @@
 public class Main {
     public static void main(String[] args) {
 
-        ShoppingCart cart = new ShoppingCart();
+        ShoppingCart cart = new ShoppingCart(); //object
 
         double price = 100.0;
 
 
-        cart.setDiscountStrategy(new StudentDiscount());
+        cart.setDiscountStrategy(new StudentDiscount()); //same interface, different objects
         System.out.println("Student Price: $" + cart.calculateFinalPrice(price));
 
 
